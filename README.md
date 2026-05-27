@@ -117,8 +117,3 @@ BigQuery Production Table
 
 
 
-Soft-delete handling using is_active
-Transformation using n8n Code nodes
-Schema normalization for BigQuery
-Retry-friendly workflow structure
-Scalable architecture for future improvements
