@@ -47,6 +47,34 @@ The business needed a dependable product data pipeline that could support cleane
 
 ---
 
+## Key Features
+
+- Shoprenter product extraction
+- Pagination support
+- Product metadata enrichment
+- Product name extraction
+- Short and long description extraction
+- Manufacturer metadata handling
+- BigQuery staging-table architecture
+- BigQuery MERGE / UPSERT logic
+- Duplicate prevention using `sr_product_id`
+- Soft-delete handling using `is_active`
+- Transformation using n8n Code nodes
+- Schema normalization for BigQuery
+- Retry-friendly workflow structure
+- Scalable architecture for future improvements
+
+## Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| n8n | Workflow automation and orchestration |
+| Shoprenter API | Product data source |
+| Google BigQuery | Data warehouse |
+| JavaScript Code Nodes | Data transformation |
+| BigQuery SQL | MERGE / UPSERT and reconciliation logic |
+| HTTP Basic Auth | Shoprenter API authentication |
+
 ## Business Impact
 
 This automation helped the client create a reliable product data foundation.
@@ -89,16 +117,6 @@ BigQuery Production Table
 
 
 
-Key Features
-Shoprenter product extraction
-Pagination support
-Product metadata enrichment
-Product name extraction
-Short and long description extraction
-Manufacturer metadata handling
-BigQuery staging-table architecture
-BigQuery MERGE / UPSERT logic
-Duplicate prevention using sr_product_id
 Soft-delete handling using is_active
 Transformation using n8n Code nodes
 Schema normalization for BigQuery
